@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/api/config", "destination": "/mock/config.json" },
+    { "source": "/api/flywheel", "destination": "/mock/flywheel.json" },
+    { "source": "/api/coin", "destination": "/mock/coin.json" },
+    { "source": "/api/forks", "destination": "/mock/forks.json" },
+    { "source": "/api/coin-image", "destination": "/mock/coin-image.jpg" }
+  ]
+}

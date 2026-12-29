@@ -1,0 +1,2 @@
+Place ici app.js et app.css (et tout autre fichier source qu'ils importent).
+Sans eux, le build échoue.
